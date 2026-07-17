@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Thủy
 
-<!--
-**thuy-pham-2k5/thuy-pham-2k5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student at CodeGym | 💻 Passionate about Java & Web Development
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- Java, Spring Boot, Hibernate
+- React, JavaScript, HTML/CSS
+- MySQL, PostgreSQL
+- Git, Docker, Jira, Trello
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- [Taskmaster](https://github.com/thuy-pham-2k5/Taskmaster): Task management app with Spring Boot backend.  
+- Clinic Skin: a dermatology clinic management application. 
+  - The backend ([clinic-skin-be](https://github.com/PhamThom129D/clinic-skin-be)) manages patient records, appointment scheduling, doctor profiles, dermatology treatment services, and billing. 
+  - The frontend ([clinic-skin-fe](https://github.com/PhamThom129D/clinic-skin-fe)) provides an intuitive interface for patients to book appointments, view treatment plans, and receive reminders, while staff can manage check-ins and update patient records.
+
+## 📫 Contact
+- Email: phamthikimthuy05@gmail.com
+- LinkedIn: https://www.linkedin.com/in/thuy-pham-k5/
